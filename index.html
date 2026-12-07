@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Astrologer | Palm Reading &amp; Horoscope (Chino) Consultation, Nepal</title>
+<meta name="description" content="Palm reading (haat herne), horoscope and birth chart reading (chino herne), kundali matching, muhurat and vastu guidance. Book on WhatsApp.">
+<meta property="og:title" content="Astrologer | Palm Reading & Horoscope Consultation">
+<meta property="og:description" content="Palm reading, horoscope, kundali matching and more. Book on WhatsApp.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2315142B'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23E9A23B'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700&family=Hind:wght@400;500;600&family=Noto+Serif+Devanagari:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Astrologer","description":"Palm reading, horoscope and astrology consultation","address":{"@type":"PostalAddress","addressCountry":"NP"}}</script>
+</head>
+<body>
+<header class="nav" id="top">
+  <a class="brand" href="#top"><span class="sun" aria-hidden="true">☉</span><span data-name></span></a>
+  <nav id="menu" aria-label="Main">
+    <a href="#about" data-i18n="nav_about"></a>
+    <a href="#services" data-i18n="nav_services"></a>
+    <a href="#process" data-i18n="nav_process"></a>
+    <a href="#faq" data-i18n="nav_faq"></a>
+    <a href="#contact" data-i18n="nav_contact"></a>
+  </nav>
+  <div class="nav-right">
+    <button id="lang" class="lang" aria-label="Change language">नेपाली</button>
+    <button id="burger" class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1 data-i18n="hero_title"></h1>
+      <p class="lead" data-i18n="hero_sub"></p>
+      <div class="btns">
+        <a class="btn gold" data-wa="general" target="_blank" rel="noopener" data-i18n="book"></a>
+        <a class="btn ghost" href="#services" data-i18n="view_services"></a>
+      </div>
+    </div>
+    <svg class="chart" viewBox="0 0 320 320" role="img" aria-label="Kundali birth chart">
+      <g fill="none" stroke="#E9A23B" stroke-width="1.6" stroke-linejoin="round">
+        <rect x="10" y="10" width="300" height="300"/>
+        <path d="M10 10L310 310M310 10L10 310"/>
+        <path d="M160 10L310 160L160 310L10 160Z"/>
+      </g>
+      <g fill="#E9A23B" font-size="22" text-anchor="middle" font-family="serif">
+        <text x="160" y="92">☉</text><text x="238" y="170">☽</text><text x="160" y="258">♃</text><text x="82" y="170">♄</text>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<section id="about" class="sec">
+  <div class="wrap about">
+    <figure class="photo" id="photo"><span class="ph" aria-hidden="true">☉</span></figure>
+    <div>
+      <h2 data-i18n="about_title"></h2>
+      <p data-i18n="about_text"></p>
+      <ul class="facts" id="facts"></ul>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="sec alt">
+  <div class="wrap">
+    <h2 data-i18n="services_title"></h2>
+    <div class="grid" id="services-grid"></div>
+  </div>
+</section>
+
+<section id="process" class="sec">
+  <div class="wrap two">
+    <div>
+      <h2 data-i18n="steps_title"></h2>
+      <ol class="steps" id="steps"></ol>
+    </div>
+    <div class="need">
+      <h3 data-i18n="need_title"></h3>
+      <ul id="need"></ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt">
+  <div class="wrap">
+    <h2 data-i18n="testi_title"></h2>
+    <div class="grid" id="testi"></div>
+  </div>
+</section>
+
+<section id="faq" class="sec">
+  <div class="wrap narrow">
+    <h2 data-i18n="faq_title"></h2>
+    <div id="faq-list"></div>
+  </div>
+</section>
+
+<section id="contact" class="sec dark">
+  <div class="wrap two">
+    <div>
+      <h2 data-i18n="contact_title"></h2>
+      <p class="lead" data-i18n="contact_sub"></p>
+      <a class="btn gold" data-wa="general" target="_blank" rel="noopener" data-i18n="book"></a>
+      <ul class="info" id="info"></ul>
+    </div>
+    <form id="bookform" novalidate>
+      <h3 data-i18n="form_title"></h3>
+      <label><span data-i18n="f_name"></span><input name="name" required autocomplete="name"></label>
+      <label><span data-i18n="f_service"></span><select name="service" id="f-service"></select></label>
+      <div class="row">
+        <label><span data-i18n="f_dob"></span><input type="date" name="dob"></label>
+        <label><span data-i18n="f_tob"></span><input type="time" name="tob"></label>
+      </div>
+      <label><span data-i18n="f_pob"></span><input name="pob"></label>
+      <label><span data-i18n="f_msg"></span><textarea name="msg" rows="3"></textarea></label>
+      <p class="err" id="err" role="alert" hidden></p>
+      <button class="btn gold" type="submit" data-i18n="f_send"></button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap"><p>© <span id="year"></span> <span data-name></span></p><p class="small" data-i18n="disclaimer"></p></div>
+</footer>
+
+<a class="float" data-wa="general" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="#fff" d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z"/><path fill="#1FA855" d="M8.5 7.5c-.6.6-.9 1.600-.3 2.900.9 2 2.600 3.700 4.600 4.600 1.300.6 2.300.3 2.900-.3.300-.4.300-.9 0-1.100l-1.400-.8c-.3-.2-.6-.1-.8.100l-.4.500c-.2.200-.4.200-.6.100-.9-.4-1.700-1.200-2.100-2.100-.1-.2-.1-.4.100-.6l.5-.4c.2-.2.300-.5.100-.8l-.8-1.400c-.2-.3-.7-.3-1.100-.1z"/></svg>
+</a>
+
+<script src="js/config.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
